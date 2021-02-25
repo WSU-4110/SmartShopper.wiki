@@ -1,14 +1,14 @@
 ## **Start Here**
 [Home](https://github.com/WSU-4110/SmartShopper/wiki)
 ## **Sprint Plans**
-Sprint Plan 1
-Sprint Plan 2
-Sprint Plan 3
+Sprint Plan 1<br/>
+Sprint Plan 2<br/>
+Sprint Plan 3<br/>
 ## **Sprint Retrospectives**
-Sprint Retrospective 1
-Sprint Retrospective 2
-Sprint Retrospective 3
+Sprint Retrospective 1<br/>
+Sprint Retrospective 2<br/>
+Sprint Retrospective 3<br/>
 ## **Meeting Minutes**
 [Scrum Meeting #1](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%231-2-2-2021)
-Scrum Meeting #2
-Scrum Meeting #3
+Scrum Meeting #2<br/>
+Scrum Meeting #3<br/>
