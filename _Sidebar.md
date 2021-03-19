@@ -15,4 +15,17 @@ Backlog 3<br/>
 ## **Meeting Minutes**
 [Scrum Meeting #1](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%231-2-2-2021)<br/>
 [Scrum Meeting #2](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%232-2-9-2021)<br/>
-Scrum Meeting #3<br/>
+[Scrum Meeting #3]<br/>
+[Scrum Meeting #4]<br/>
+[Scrum Meeting #5]<br/>
+[Scrum Meeting #6]<br/>
+[Scrum Meeting #7]<br/>
+[Scrum Meeting #8]<br/>
+[Scrum Meeting #9]<br/>
+[Scrum Meeting #10]<br/>
+[Scrum Meeting #11]<br/>
+[Scrum Meeting #12]<br/>
+[Scrum Meeting #13]<br/>
+[Scrum Meeting #14]<br/>
+[Scrum Meeting #15]<br/>
+
