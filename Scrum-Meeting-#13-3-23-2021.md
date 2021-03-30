@@ -1,4 +1,4 @@
-# Scrum Meeting 3/23/2021
+### Scrum Meeting 13
 ## Things to Finish
 •	Updated My List -> Adrian <br/>
 o	When you add something, it should delete the old list (Adrian)<br/>
