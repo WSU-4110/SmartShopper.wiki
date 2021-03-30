@@ -1,4 +1,4 @@
-### Scrum Meeting #15 3/30/21
+### Scrum Meeting #14 3/30/21
 ## Progress:
 •	The application deletion is coming along nicely <br/>
 •	Add component should update myList<br/>
