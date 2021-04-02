@@ -10,7 +10,7 @@ Sprint Retrospective 2<br/>
 Sprint Retrospective 3<br/>
 ## **Backlogs**
 [Backlog 1](https://github.com/WSU-4110/SmartShopper/wiki/Backlog-1)<br/>
-Backlog 2<br/>
+[Backlog 2](https://github.com/WSU-4110/SmartShopper/wiki/Backlog-2)<br/>
 Backlog 3<br/>
 ## **Meeting Minutes**
 [Scrum Meeting #1](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%231-2-2-2021)<br/>
