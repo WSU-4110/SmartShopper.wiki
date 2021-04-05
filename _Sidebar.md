@@ -5,7 +5,7 @@ Sprint Plan 1<br/>
 Sprint Plan 2<br/>
 Sprint Plan 3<br/>
 ## **Sprint Retrospectives**
-[Sprint Retrospective 1] (https://github.com/WSU-4110/SmartShopper/wiki/Sprint-Retrospective-1) 1<br/>
+[Sprint Retrospective 1](https://github.com/WSU-4110/SmartShopper/wiki/Sprint-Retrospective-1)<br/>
 Sprint Retrospective 2<br/>
 Sprint Retrospective 3<br/>
 ## **Backlogs**
