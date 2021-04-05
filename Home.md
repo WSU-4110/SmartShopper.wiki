@@ -7,7 +7,7 @@ Our Team is composed of
 * Fardus Ahmed
 * Adrian Tarnowski
 * Justin Crawford
-* Jacob Shnur
+* Jacob Schnur
 
 To develop our application we used
 * React Native
