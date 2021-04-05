@@ -1,28 +1,22 @@
 # Bug Fixes
 
 ## Home Screen
-* Buttons were not customizable (January 25, 2021)
-* Problem was fixed on (January 29, 2021)
+* Buttons were not customizable (January 25, 2021) -> [Problem was fixed on (January 29, 2021)]
 
-* Custom buttons did not display text (January 29, 2021)
-* Problem was fixed on (January 30, 2021)
+* Custom buttons did not display text (January 29, 2021) -> [Problem was fixed on (January 30, 2021)]
 
 ## Navigation
-* Screen navigation would not display correct path (February 3,2021)
-* Problem was fixed on (February 3,2021)
+* Screen navigation would not display correct path (February 3,2021) -> [Problem was fixed on (February 3,2021)]
 
 ## Create List
 
 * When setting price of an item, the user could type anything (January 29,2021)
-* Problem was fixed on (February 16, 2021)
+* Problem was fixed on (February 16, 2021)]
 
-* When adding an item user could add an item with no name (January 29, 2021)
-* Problem was fixed on (February 9, 2021)
+* When adding an item user could add an item with no name (January 29, 2021) -> [Problem was fixed on (February 9, 2021)]
 
 ## My List & History
 
-* My List and History would not display information from database (March 8, 2021)
-* Problem was fixed on (March 11,2021)
+* My List and History would not display information from database (March 8, 2021) -> [Problem was fixed on (March 11,2021)]
 
-* Delete button from My List and History would not delete products from database. (March 12, 2021)
-* Problem was fixed on (March 30, 2021)
+* Delete button from My List and History would not delete products from database. (March 12, 2021) -> [Problem was fixed on (March 30, 2021)]
