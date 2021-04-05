@@ -10,8 +10,7 @@
 
 ## Create List
 
-* When setting price of an item, the user could type anything (January 29, 2021)
-* Problem was fixed on (February 16, 2021)]
+* When setting price of an item, the user could type anything (January 29, 2021) -> [Problem was fixed on (February 16, 2021)]
 
 * When adding an item user could add an item with no name (January 29, 2021) -> [Problem was fixed on (February 9, 2021)]
 
