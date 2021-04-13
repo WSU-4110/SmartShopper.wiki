@@ -29,5 +29,6 @@ Sprint Plan 3<br/>
 [Scrum Meeting #14](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%2314-3-30-21)<br/>
 [Scrum Meeting #15](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%2315-4-6-21)<br/>
 [Scrum Meeting #16](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%2316-4-10-21)<br/>
+[Scrum Meeting #17]<br/>
 ## **Bug Fixes**
 [Bug Fixes](https://github.com/WSU-4110/SmartShopper/wiki/Bug-Fixes)
