@@ -17,4 +17,4 @@ CSC4111
 * Be available to help with questions
 
 
-                                           **NEXT MEETING 3/20/21 progress update and chance to ask for help**
+                                           **NEXT MEETING 3/23/21 progress update and chance to ask for help**
