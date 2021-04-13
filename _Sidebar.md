@@ -24,7 +24,7 @@ Sprint Plan 3<br/>
 [Scrum Meeting #9](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%239-3-7-2021)<br/>
 [Scrum Meeting #10](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%2310-3-12-2021)<br/>
 [Scrum Meeting #11](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%2311-3-13-2021)<br/>
-[Scrum Meeting #12]<br/>
+[Scrum Meeting #12](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%2312-3-16-2021)<br/>
 [Scrum Meeting #13](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%2313-3-23-2021)<br/>
 [Scrum Meeting #14](https://github.com/WSU-4110/SmartShopper/wiki/Scrum-Meeting-%2314-3-30-21)<br/>
 [Scrum Meeting #15]<br/>
