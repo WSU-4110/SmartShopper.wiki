@@ -1,7 +1,7 @@
 SmartShopper 
 Scrum Meeting #7
 CSC4111 
-2/20/2021 
+2/27/2021 
 
 # Scrum Meeting 7
 ## Assign Tasks for Sprint 2
