@@ -24,4 +24,4 @@ CSC4111
 * Help work on others tasks when they need it
 * Start to finish up Sprint 2 and prepare for presentation
 
-                                                           **NEXT MEETING 3/7/21**
+                                    **NEXT MEETING 3/7/21 to prepare for presentation**
