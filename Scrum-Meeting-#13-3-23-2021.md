@@ -1,5 +1,6 @@
 ### Scrum Meeting 13
 ## Things to Finish
+### Reminder and updates to things we want to work on
 •	Updated My List -> Adrian <br/>
 o	When you add something, it should delete the old list (Adrian)<br/>
 •	Notification -> Justin<br/>
