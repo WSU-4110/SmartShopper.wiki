@@ -1,4 +1,4 @@
-### Scrum Meeting #14 4/6/21
+### Scrum Meeting #15 4/6/21
 ## Progress:
 * Justin has worked on working on how the application looks
 * He also has a navigation system that is working but we are not sure how to implement it yet
@@ -18,3 +18,4 @@
 * We found out that JEST will work well for this
 * Next meeting we will assign who does what part 
 * Since it got delayed we have a little more time
+                                                 ** Next Meeting will be 4/10/21 **
