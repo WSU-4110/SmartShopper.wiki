@@ -6,7 +6,7 @@
 * Fardus -> add
 * Jacob -> History
 * Adrian -> Navigation/Recommendations 
-We will also talk about how JEST works in the next meeting however, since this is a individual assignment now that we know who does what we can start to work on it.
+* We will also talk about how JEST works in the next meeting however, since this is a individual assignment now that we know who does what we can start to work on it.
 ## Next Meeting Tasks:
 * Progress Update
 * Help with any questions
