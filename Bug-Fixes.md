@@ -19,3 +19,6 @@
 * My List and History would not display information from database (March 8, 2021) -> [Problem was fixed on (March 11, 2021)]
 
 * Delete button from My List and History would not delete products from database. (March 12, 2021) -> [Problem was fixed on (March 30, 2021)]
+
+## Checklist
+* When pressing an item, all items are checked off (April 10, 2021).
