@@ -10,11 +10,11 @@ CSC4111
 * Work on search bar -> Justin
 * Work on Home Screen -> Adrian
 
-                                                     **NEXT MEETING Talk About HW3**
+                                     **NEXT MEETING Talk About HW3**
 ## This Week
 * Finish the individual tasks
 * Take individual tasks and fuse them into one project at next meeting
 * Think about HW3 for next meeting
 * Ask questions and get ready for presentation 1
 
-                                                           **NEXT MEETING 2/18/21**
+                                     **NEXT MEETING 2/18/21**
