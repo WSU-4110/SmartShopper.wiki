@@ -20,4 +20,4 @@ CSC4111
 * Assign Sprint 3 tasks
 * Work on Sprint 3
 
-                                               **NEXT MEETING 3/16/21 assign Sprint 3 tasks**
+                             **NEXT MEETING 3/16/21 assign Sprint 3 tasks**
