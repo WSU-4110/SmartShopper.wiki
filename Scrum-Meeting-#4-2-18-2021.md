@@ -14,10 +14,10 @@ CSC4111
 * Assign what aspect each person will write about
 * Have one more meeting 2/20/21 to finalize the hw
 
-                                                     **NEXT MEETING Finalize HW 3**
+                                     **NEXT MEETING Finalize HW 3**
 ## This Week
 * Work on Finishing hw 3
 * Prepare for presentation number 1
 * Have a practice presentation at the next meeting
 
-                                                           **NEXT MEETING 2/20/21**
+                                     **NEXT MEETING 2/20/21**
