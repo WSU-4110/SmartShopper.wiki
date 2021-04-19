@@ -18,7 +18,7 @@ CSC4111
 * Justin will work on creating a search bar
 * Kris will start to look at a data base implementation that will be used to hold the items.
 
-                           **Work on this for a week then give progress status**
+                             **Work on this for a week then give progress status**
 ## This Week
 * Work on Sprint 2 task
 * Help research data base incase Kris needs help
