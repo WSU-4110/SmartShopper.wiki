@@ -2,7 +2,7 @@ Tasks:<br/>
 **Jacob Schnur**:<br/>
 Navigation--> FR2<br/>
 Expiration--> FR8<br/>
-Splash Screen --> FR12 <br/>
+Splash Screen --> FR12 (*This got finished but due to the stack it wont be in the app*)<br/>
 **Justin**:<br/>
 Notification --> FR6 (*Not Fully Done)<br/>
 Search Bar --> FR9 (*Not Fully Done*)<br/>
