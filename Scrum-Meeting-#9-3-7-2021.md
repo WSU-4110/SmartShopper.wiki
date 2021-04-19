@@ -16,4 +16,4 @@ CSC4111
 * Think about Sprint 3
 * Discuss Ideas for Sprint 3
 
-                                    **NEXT MEETING 3/12/21 to Finalize Sprint 2**
+                                  **NEXT MEETING 3/12/21 to Finalize Sprint 2**
