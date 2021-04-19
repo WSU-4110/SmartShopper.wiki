@@ -13,7 +13,7 @@ CSC4111
 * If we are stuck reach out for help
 * Need to start seeing what is the most important and what is not
 
-                               **Quick Meeting to go over Sprint 2 tomorrow we will talk about Sprint 3**
+                  **Quick Meeting to go over Sprint 2 tomorrow we will talk about Sprint 3**
 ## This Week
 * Think about Sprint 3
 * Plan out the final main stretch for Sprint 3
