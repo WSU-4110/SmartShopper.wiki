@@ -10,7 +10,7 @@ CSC4111
 * Start to work on the application screen.
 
 
-                                        **NEXT MEETING ASSIGN TASKS TO DO**
+                                     **NEXT MEETING ASSIGN TASKS TO DO**
 ## This Week
 * Individual Research
 * Prepare to start the project next week.
