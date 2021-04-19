@@ -15,4 +15,4 @@ CSC4111
 * Individual Research
 * Prepare to start the project next week.
 
-                                                           **NEXT MEETING 2/16/21**
+                                     **NEXT MEETING 2/16/21**
