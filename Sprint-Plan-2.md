@@ -10,7 +10,8 @@ Search Bar --> FR9 (*More work on in next sprints*)<br/>
 Home Page (*More work on in next sprints*)<br/>
 **Kris/Fardus**:<br/>
 Database--> NR4,FR4 (with the data base Kris also learned how to save list to data base)<br/>
-Add --> FR14 (*More work on in next sprints*)<br/><br/>
+Add --> FR14 (*More work on in next sprints*)<br/>
+Save --> FR4<br/><br/>
 
 Other Notes:<br/>
 * This sprint was a more larger one for our group as we found a lot more of the tasks being completed. We also worked more as a team to complete these tasks.
