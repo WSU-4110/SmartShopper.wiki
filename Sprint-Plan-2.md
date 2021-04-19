@@ -8,6 +8,7 @@ Splash Screen --> FR12 (*More work on in next sprints*)<br/>
 Search Bar --> FR9 (*More work on in next sprints*)<br/>
 **Adrian**:<br/>
 Home Page (*More work on in next sprints*)<br/>
+Custom Buttons --> NR2
 **Kris/Fardus**:<br/>
 Database--> NR4,FR4 (with the data base Kris also learned how to save list to data base)<br/>
 Add --> FR14 (*More work on in next sprints*)<br/>
