@@ -11,11 +11,11 @@ CSC4111
 * We practice the presentation one more time
 
 
-                                         **NEXT MEETING Reflect on Sprint 1 and prepare for Sprint 2**
+                                     **NEXT MEETING Reflect on Sprint 1 and prepare for Sprint 2**
 ## This Week
 * Finalized HW3
 * Prepared for presentation 1
 * Prepare for Sprint 1 review
 * Write reflection on Sprint 1
 
-                                                           **NEXT MEETING 2/23/21**
+                                     **NEXT MEETING 2/23/21**
