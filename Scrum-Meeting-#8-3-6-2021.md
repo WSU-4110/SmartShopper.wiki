@@ -18,10 +18,10 @@ CSC4111
 * Implementing SQLite
 * Use custom buttons with navigation
 
-                                **We also assigned parts for HW#4 so we can finish that **
+                           **We also assigned parts for HW#4 so we can finish that **
 ## This Week
 * Work on Sprint 2 task
 * Help work on others tasks when they need it
 * Start to finish up Sprint 2 and prepare for presentation
 
-                                 **NEXT MEETING 3/7/21 to prepare for presentation**
+                               **NEXT MEETING 3/7/21 to prepare for presentation**
