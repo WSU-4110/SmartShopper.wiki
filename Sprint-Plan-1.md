@@ -1,11 +1,11 @@
 Tasks:<br/>
-Jacob Schnur:<br/>
+**Jacob Schnur**:<br/>
 Splash Screen --> FR12 (*More work on in next sprints*)<br/>
-Justin:<br/>
+**Justin**:<br/>
 Search Bar --> FR9 (*More work on in next sprints*)<br/>
-Adrian:<br/>
+**Adrian**:<br/>
 Home Page (*More work on in next sprints*)<br/>
-Kris/Fardus:<br/>
+**Kris/Fardus**:<br/>
 Add Item --> FR14 (*More work on in next sprints*)<br/><br/>
 
 Other Notes:<br/>
