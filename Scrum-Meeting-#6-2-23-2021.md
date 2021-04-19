@@ -20,4 +20,4 @@ CSC4111
 * Assign tasks for Sprint 2
 * Think about what still needs more work from Sprint 1
 
-                                                           **NEXT MEETING 2/27/21**
+                                         **NEXT MEETING 2/27/21**
