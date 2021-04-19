@@ -14,7 +14,7 @@ CSC4111
 * Notifications?
 * Splash Screen?
 
-                     **Quick Meeting to go over Sprint 3 we will have another meeting Tuesday to assign tasks and add and remove items**
+        **Quick Meeting to go over Sprint 3 we will have another meeting Tuesday to assign tasks and add and remove items**
 ## This Week
 * Assign Sprint 3 tasks
 * Work on Sprint 3
