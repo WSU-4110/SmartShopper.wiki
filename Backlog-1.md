@@ -1,5 +1,5 @@
 ## Focus
-* Want to create a splash screen to grab the users' attention
+* Want to create a splash screen to grab the user's attention
 * Display a homepage for the user to display the available options 
 * Must add an item to a list
 * Would like to be able to search the saved lists
