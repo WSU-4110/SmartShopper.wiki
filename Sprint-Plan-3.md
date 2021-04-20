@@ -10,7 +10,7 @@ Organization<br/>
 **Adrian**:<br/>
 History--> FR11<br/>
 Home Page <br/>
-Check List--> FR3(*Not Fully Done*)<br/>
+Check List--> FR3 (*Not Fully Done*)<br/>
 **Kris**:<br/>
 Recommended Items--> FR7 <br/>
 History--> FR11<br/>
